@@ -25,21 +25,24 @@ Those values can come from:
 
 ## What is included
 
-- `WF100DPZ_REG.pdf` / `WF100DPZ_REG.md`
+- [`API.md`](API.md)
+  - Archived API notes/reference material captured during development.
+
+- [`datasheets/WF100DPZ_REG.pdf`](datasheets/WF100DPZ_REG.pdf) / [`datasheets/WF100DPZ_REG.md`](datasheets/WF100DPZ_REG.md)
   - Register-level `WF100DPZ` documentation used as a primary baseline.
 
-- `WF100D_OEM.pdf` / `WF100D_OEM.md`
+- [`datasheets/WF100D_OEM.pdf`](datasheets/WF100D_OEM.pdf) / [`datasheets/WF100D_OEM.md`](datasheets/WF100D_OEM.md)
   - OEM-style datasheet variant with overlapping but sometimes different details.
 
-- `WF100D_200KPA_S6_SPI.ino`
+- [`reference/WF100D_200KPA_S6_SPI.ino`](reference/WF100D_200KPA_S6_SPI.ino)
   - Manufacturer-supplied example sketch.
   - This file is the practical foundation for this library's initial implementation.
   - It provides critical details for:
     - 3-wire SPI transaction flow/protocol behavior
     - measurement conversion equations used for sensor outputs
 
-- `WF5803F.pdf` / `WF5803F.md`
-- `WF5803_Variometer.pdf` / `WF5803_Variometer.md`
+- [`datasheets/WF5803F.pdf`](datasheets/WF5803F.pdf) / [`datasheets/WF5803F.md`](datasheets/WF5803F.md)
+- [`datasheets/WF5803_Variometer.pdf`](datasheets/WF5803_Variometer.pdf) / [`datasheets/WF5803_Variometer.md`](datasheets/WF5803_Variometer.md)
   - Related-family reference documents that helped interpret undocumented or ambiguous behavior.
 
 ## Usage guidance

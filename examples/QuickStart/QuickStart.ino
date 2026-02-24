@@ -1,5 +1,5 @@
 #include <Arduino.h>
-#include "WF100DPZ.h"
+#include <WF100DPZ.h>
 
 // Wire these pins to your sensor module.
 static constexpr int PIN_CSB = 10;   // Chip select
@@ -51,5 +51,4 @@ void loop() {
   // Delay controls output/update rate.
   delay(500);
 }
-
 
