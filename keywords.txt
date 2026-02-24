@@ -1,0 +1,30 @@
+# Syntax Coloring Map For WF100DPZ
+
+# Datatypes (KEYWORD1)
+WF100DPZ	KEYWORD1
+Mode	KEYWORD1
+StatusCode	KEYWORD1
+Config	KEYWORD1
+Sample	KEYWORD1
+
+# Methods and Functions (KEYWORD2)
+begin	KEYWORD2
+end	KEYWORD2
+readTemp	KEYWORD2
+readPressure	KEYWORD2
+readCombined	KEYWORD2
+read	KEYWORD2
+start	KEYWORD2
+ready	KEYWORD2
+getResult	KEYWORD2
+cancel	KEYWORD2
+startContinuous	KEYWORD2
+continuousReady	KEYWORD2
+getContinuousResult	KEYWORD2
+stopContinuous	KEYWORD2
+readPartId	KEYWORD2
+readStatus	KEYWORD2
+setConfig	KEYWORD2
+getConfig	KEYWORD2
+setSampleInterval	KEYWORD2
+getSampleInterval	KEYWORD2
